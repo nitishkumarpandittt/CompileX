@@ -2,6 +2,8 @@
 
 A modern, full-stack web application for online code editing and compilation with support for multiple programming languages.
 
+**Live Demo:** [compilex.nitishh.in](https://compilex.nitishh.in)
+
 ## 🚀 Features
 
 - **Multi-Language Support**: Python, JavaScript, Java, C++, C, Bash
@@ -38,7 +40,7 @@ A modern, full-stack web application for online code editing and compilation wit
 
 ### 1. Clone the repository
 ```bash
-git clone <repository-url>
+git clone https://github.com/nitishkumarpandittt/CompileX.git
 cd CompileX
 ```
 
@@ -156,6 +158,4 @@ For support and questions:
 
 ---
 
-**CompileX** - Transform your ideas into reality with the power of cloud-based coding! - Full-Stack Multi-Language Code IDE
-
-CompileX is a powerful web-based integrated development environment (IDE) that supports multiple programming languages including Python, JavaScript, C, C++, Java, and Bash. Built with React frontend and Node.js backend, it provides a seamless coding experience with real-time code execution and project management.
+**CompileX** — Full-stack multi-language online code editor and compiler.
